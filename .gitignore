@@ -42,3 +42,22 @@ target/
 .idea/
 *.iml
 .DS_Store
+
+### Environment variables & local secrets ###
+.env
+.env.*
+!.env.example
+
+### Local / profile-specific Spring configs ###
+application-local.properties
+application-local.yml
+application-dev.properties
+application-dev.yml
+application-prod.properties
+application-prod.yml
+
+### Keys & certificates ###
+*.pem
+*.key
+*.p12
+*.jks
